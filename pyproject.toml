@@ -1,0 +1,15 @@
+[project]
+name = "langraph-assignment"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain>=1.2.7",
+    "langchain-community>=0.4.1",
+    "langchain-core>=1.2.7",
+    "langchain-groq>=1.1.1",
+    "langgraph>=1.0.7",
+    "python-dotenv>=1.2.1",
+    "typing>=3.10.0.0",
+]
